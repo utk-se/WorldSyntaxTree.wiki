@@ -14,3 +14,7 @@ wsyntree-collector -v db init
 # if you wish to re-initialize a database by **DELETING ALL DATA** and re-creating:
 wsyntree-collector -v db init --delete
 ```
+
+# Running the collector
+
+TODO: collector design is still being changed during development
