@@ -1,0 +1,1 @@
+Welcome to anyone interested in using WST for any purpose, included in the wiki is a variety of information about how to get set up, work with, and write new software using WST.
